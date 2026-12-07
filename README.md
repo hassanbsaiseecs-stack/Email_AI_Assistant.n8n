@@ -6,7 +6,18 @@ An AI automation that reads a store's customer emails, sorts them, drafts replie
 
 ## The problem
 Small online stores get dozens of emails a day: order questions, sizing questions, returns, complaints, supplier offers and spam. The owner spends hours sorting and replying.
+## Demo
 
+**The n8n workflow**
+![Workflow](screenshots/workflow.png)
+
+**Email log (Google Sheets) and AI draft reply (Gmail)**
+| | |
+|---|---|
+| ![Email log](screenshots/sheet.png) | ![AI draft reply](screenshots/draft.png) |
+
+**Urgent alert sent to the owner**
+<img src="screenshots/alert.jpeg" width="320">
 ## What it does
 1. **Reads** every new email in the inbox (Gmail)
 2. **Classifies** it into 8 categories and sets urgency: low, medium or high
