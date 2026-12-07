@@ -14,9 +14,11 @@ Small online stores get dozens of emails a day: order questions, sizing question
 **Email log (Google Sheets) and AI draft reply (Gmail)**
 | | |
 |---|---|
-| ![Email log](screenshots/sheet.png) | ![AI draft reply](screenshots/draft.png) |
+| ![Email log](screenshots/sheet.png) 
+![AI draft reply](screenshots/draft.png)
 
 **Urgent alert sent to the owner**
+
 <img src="screenshots/alert.jpeg" width="320">
 ## What it does
 1. **Reads** every new email in the inbox (Gmail)
